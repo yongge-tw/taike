@@ -1,0 +1,7 @@
+測測您的台客指數｜勇哥大聲公特輯
+
+three.js r159 — MIT License, Copyright 2010-2023 Three.js Authors. https://github.com/mrdoob/three.js/blob/r159/LICENSE
+twround.woff2 — subset of "Chiron GoRound TC" (昭源環方), SIL Open Font License 1.1. https://openfontlicense.org
+day.mp3 / night.mp3 — 本作專屬配樂，已取得商用授權。
+聲音題旋律：〈望春風〉（鄧雨賢曲）、〈給愛麗絲〉（貝多芬曲），由程式即時合成。
+3D 模型、場景、音效：全部由本作程式產生。
